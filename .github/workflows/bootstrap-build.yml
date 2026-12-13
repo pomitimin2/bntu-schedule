@@ -16,7 +16,7 @@ jobs:
 
       - name: Extract project archive
         run: |
-          ARCHIVE="./bntu_schedule_app_source_fixed.zip"
+          ARCHIVE="./bntu_schedule_app_source_fixed2.zip"
           test -n "$ARCHIVE"
           mkdir extracted
           unzip -q "$ARCHIVE" -d extracted
